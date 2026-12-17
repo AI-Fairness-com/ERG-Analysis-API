@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "ERG Analysis API: companion code for Hands-On Electroretinography in the Age of AI"
+authors:
+  - family-names: "Tavakoli"
+    given-names: "Hamid"
+version: 2.5.2
+date-released: 2026-12-17
+url: "https://github.com/AI-Fairness-com/ERG-Analysis-API"
+repository-code: "https://github.com/AI-Fairness-com/ERG-Analysis-API"
+keywords:
+  - "electroretinography"
+  - "ERG"
+  - "ISCEV"
+  - "signal-processing"
+  - "machine-learning"
+  - "teaching"
+license: Apache-2.0
+abstract: "Companion code for the book Hands-On Electroretinography in the Age of AI (Apress, forthcoming). It holds the code of every chapter, a pipeline that processes ISCEV 2022 full-field ERG recordings, and a small web application that turns a recording into a four-layer report with a traffic-light result. For research and teaching use only: it is not a medical device, has not been validated on patients, and must not be used for clinical decisions about a patient."
