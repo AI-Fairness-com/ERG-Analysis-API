@@ -22,3 +22,10 @@ This repository includes third-party data:
   Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
   Redistributed unchanged. Described in Baker, R.A., et al. (2025),
   Documenta Ophthalmologica, 150, 47-64.
+
+- data/samples/normative_data_baker2025.json
+  Reference limits transcribed from Tables 2, 4 and 5 of Baker, R.A., et al.
+  (2025), Documenta Ophthalmologica, 150, 47-64,
+  https://doi.org/10.1007/s10633-025-10009-2. The limits remain the
+  property of their authors and are credited here; the Apache-2.0
+  licence of this repository does not extend to them.
